@@ -1,5 +1,5 @@
 # Node.js LTS line; Renovate keeps the tag/digest current (majors wait for review).
-FROM node:24-slim AS node
+FROM node:24-slim@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530 AS node
 
 FROM python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
 
