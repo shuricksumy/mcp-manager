@@ -10,7 +10,7 @@ ARG MCP_VERSION=1.30.0
 
 # git/curl (and Node.js below) are needed by the stdio servers launched via uvx / npx.
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends git curl ca-certificates tini \
+    && apt-get install -y --no-install-recommends git curl ca-certificates libatomic1 tini \
     && rm -rf /var/lib/apt/lists/*
 
 # Node.js from the official image: Debian's nodejs (20.x) is too old for current
