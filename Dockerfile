@@ -5,7 +5,7 @@ FROM python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0
 
 # Both versions are updated by Renovate (renovate.json, custom regex managers),
 # together in one PR so they always satisfy mcp-proxy's own mcp requirement.
-ARG MCP_PROXY_VERSION=0.15.1
+ARG MCP_PROXY_VERSION=0.15.2
 ARG MCP_VERSION=1.30.0
 
 # git/curl (and Node.js below) are needed by the stdio servers launched via uvx / npx.
