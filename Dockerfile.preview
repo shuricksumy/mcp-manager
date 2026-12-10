@@ -21,7 +21,7 @@ ARG UV_VERSION=latest@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268
 FROM ghcr.io/astral-sh/uv:${UV_VERSION} AS uv
 
 # Node.js LTS line; Renovate keeps the tag/digest current (majors wait for review).
-FROM node:26-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS node
+FROM node:26-slim@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe64079911ede70f426a8346818 AS node
 
 FROM python:${PYTHON_VERSION}-slim
 
