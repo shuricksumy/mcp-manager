@@ -17,7 +17,7 @@
 #   UV_VERSION      uv image tag (default: latest)
 #   PYTHON_VERSION  python slim tag (default: 3.12)
 ARG PYTHON_VERSION=3.12
-ARG UV_VERSION=latest@sha256:c27ad011934a5ce853963fef628d402706dac38f6621bf9ccdae416e8fb225e8
+ARG UV_VERSION=latest@sha256:9e1afff0fa28872489c48436636abdb8b81f1a7cb4ad2052e73cb28b834f0027
 FROM ghcr.io/astral-sh/uv:${UV_VERSION} AS uv
 
 # Node.js LTS line; Renovate keeps the tag/digest current (majors wait for review).
