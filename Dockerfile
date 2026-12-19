@@ -1,7 +1,7 @@
 # Node.js LTS line; Renovate keeps the tag/digest current (majors wait for review).
 FROM node:26-slim@sha256:733cc443cf6497f7bbaa3e522c0367f36a806b53713eae68cbc28bfbc5e8849b AS node
 
-FROM python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+FROM python:3.12-slim@sha256:0f59c3b79279cf86522808185036a94dea807d1588f3c954763aeb2b380e15d6
 
 # Both versions are updated by Renovate (renovate.json, custom regex managers),
 # together in one PR so they always satisfy mcp-proxy's own mcp requirement.
